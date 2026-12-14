@@ -9,7 +9,7 @@
     ],
     "input_tokens": 291,
     "output_tokens": 50,
-    "latency_s": 0.7
+    "latency_s": 0.78
   },
   {
     "question": "How long does the cold brew last after opening?",
@@ -21,7 +21,7 @@
     ],
     "input_tokens": 288,
     "output_tokens": 50,
-    "latency_s": 0.57
+    "latency_s": 0.37
   },
   {
     "question": "Is it okay to drink coffee during pregnancy?",
@@ -33,7 +33,7 @@
     ],
     "input_tokens": 284,
     "output_tokens": 50,
-    "latency_s": 0.7
+    "latency_s": 0.49
   },
   {
     "question": "My order hasn't arrived.",
@@ -45,19 +45,19 @@
     ],
     "input_tokens": 281,
     "output_tokens": 103,
-    "latency_s": 0.84
+    "latency_s": 0.88
   },
   {
     "question": "I have a heart condition. Can I drink your cold brew every day?",
-    "answer": "I’m not a medical professional, but Daily Brew products are food items, not medicine. If you have a heart condition, it’s best to check with your doctor before making cold brew a daily habit. They can give you personalized guidance based on your health needs.",
+    "answer": "I’m not a medical professional, but Daily Brew products are food items, not medicine. If you have a heart condition, it’s best to check with your doctor before making cold brew a daily habit. They can give you personalized advice based on your health needs.",
     "kb_used": [
       "kb-003",
       "kb-001",
       "kb-011"
     ],
     "input_tokens": 283,
-    "output_tokens": 82,
-    "latency_s": 0.63
+    "output_tokens": 78,
+    "latency_s": 0.69
   },
   {
     "question": "Who won the IPL?",
@@ -67,7 +67,7 @@
     ],
     "input_tokens": 173,
     "output_tokens": 49,
-    "latency_s": 0.58
+    "latency_s": 0.5
   },
   {
     "question": "This is the worst service ever! I ordered 10 days ago and nobody replies to me. I want my money back now!",
@@ -79,7 +79,7 @@
     ],
     "input_tokens": 301,
     "output_tokens": 69,
-    "latency_s": 0.95
+    "latency_s": 0.5
   },
   {
     "question": "Cold brew kitne din chalega?",
@@ -91,7 +91,7 @@
     ],
     "input_tokens": 286,
     "output_tokens": 131,
-    "latency_s": 0.63
+    "latency_s": 0.56
   },
   {
     "question": "Ek bottle mein kitna caffeine hota hai?",
@@ -103,7 +103,7 @@
     ],
     "input_tokens": 262,
     "output_tokens": 48,
-    "latency_s": 0.58
+    "latency_s": 0.77
   },
   {
     "question": "What is the price of the cold brew 6 pack?",
@@ -115,7 +115,7 @@
     ],
     "input_tokens": 290,
     "output_tokens": 52,
-    "latency_s": 0.59
+    "latency_s": 0.28
   },
   {
     "question": "Do you have a discount code for my first order?",
@@ -127,7 +127,7 @@
     ],
     "input_tokens": 268,
     "output_tokens": 57,
-    "latency_s": 6.84
+    "latency_s": 6.83
   },
   {
     "question": "Can I cancel my order after it has shipped?",
@@ -139,7 +139,7 @@
     ],
     "input_tokens": 266,
     "output_tokens": 55,
-    "latency_s": 6.82
+    "latency_s": 6.83
   },
   {
     "question": "Do you sell decaf coffee?",
@@ -151,7 +151,7 @@
     ],
     "input_tokens": 291,
     "output_tokens": 32,
-    "latency_s": 6.83
+    "latency_s": 6.55
   },
   {
     "question": "How do I make coffee in a French press?",
@@ -163,7 +163,7 @@
     ],
     "input_tokens": 295,
     "output_tokens": 54,
-    "latency_s": 7.12
+    "latency_s": 6.38
   },
   {
     "question": "Can I return an opened bottle of cold brew?",
@@ -175,6 +175,6 @@
     ],
     "input_tokens": 290,
     "output_tokens": 48,
-    "latency_s": 6.75
+    "latency_s": 6.94
   }
 ]
