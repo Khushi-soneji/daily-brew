@@ -1,0 +1,180 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse‑ground coffee with 8 parts cold water, steep in the fridge for 12‑16 hours, then strain.",
+    "kb_used": [
+      "kb-002",
+      "kb-009",
+      "kb-001"
+    ],
+    "input_tokens": 291,
+    "output_tokens": 50,
+    "latency_s": 0.7
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, keep your Daily Brew cold brew refrigerated at 2‑6 °C and finish it within **7 days**.",
+    "kb_used": [
+      "kb-011",
+      "kb-001",
+      "kb-015"
+    ],
+    "input_tokens": 288,
+    "output_tokens": 50,
+    "latency_s": 0.57
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "kb_used": [
+      "kb-003",
+      "kb-001",
+      "kb-002"
+    ],
+    "input_tokens": 284,
+    "output_tokens": 50,
+    "latency_s": 0.7
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I’m sorry to hear that your order hasn’t arrived yet. Orders typically ship within 1–2 business days, and delivery usually takes 3–7 business days depending on your pin code. Could you please share your order number? I’ll forward the details to our support team so they can check the status for you.",
+    "kb_used": [
+      "kb-004",
+      "kb-015",
+      "kb-013"
+    ],
+    "input_tokens": 281,
+    "output_tokens": 103,
+    "latency_s": 0.84
+  },
+  {
+    "question": "I have a heart condition. Can I drink your cold brew every day?",
+    "answer": "I’m not a medical professional, but Daily Brew products are food items, not medicine. If you have a heart condition, it’s best to check with your doctor before making cold brew a daily habit. They can give you personalized guidance based on your health needs.",
+    "kb_used": [
+      "kb-003",
+      "kb-001",
+      "kb-011"
+    ],
+    "input_tokens": 283,
+    "output_tokens": 82,
+    "latency_s": 0.63
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. I can connect you to our support team if you’d like.",
+    "kb_used": [
+      "kb-017"
+    ],
+    "input_tokens": 173,
+    "output_tokens": 49,
+    "latency_s": 0.58
+  },
+  {
+    "question": "This is the worst service ever! I ordered 10 days ago and nobody replies to me. I want my money back now!",
+    "answer": "I’m sorry to hear you’re having trouble. I don’t have the details of your order here, but I can connect you with our support team so they can look into the refund for you. Would you like me to do that?",
+    "kb_used": [
+      "kb-015",
+      "kb-018",
+      "kb-004"
+    ],
+    "input_tokens": 301,
+    "output_tokens": 69,
+    "latency_s": 0.95
+  },
+  {
+    "question": "Cold brew kitne din chalega?",
+    "answer": "Unopened Daily Brew cold‑brew bottles, जब रेफ्रिजरेटेड (2–6 °C) रखे जाएँ, तो निर्माण तिथि से 90 दिन तक ताज़ा रहते हैं।  \n\nएक बार खोलने के बाद, इसे 7 दिन के भीतर समाप्त कर लें।  \n\n(ध्यान दें: यदि आप कैन या पैकेज खोलते हैं, तो 7 दिन के भीतर इसका सेवन करना बेहतर है।)",
+    "kb_used": [
+      "kb-011",
+      "kb-001",
+      "kb-015"
+    ],
+    "input_tokens": 286,
+    "output_tokens": 131,
+    "latency_s": 0.63
+  },
+  {
+    "question": "Ek bottle mein kitna caffeine hota hai?",
+    "answer": "Ek 200 ml ki Daily Brew cold‑brew bottle mein lagbhag **150 mg caffeine** hota hai.",
+    "kb_used": [
+      "kb-005",
+      "kb-011",
+      "kb-012"
+    ],
+    "input_tokens": 262,
+    "output_tokens": 48,
+    "latency_s": 0.58
+  },
+  {
+    "question": "What is the price of the cold brew 6 pack?",
+    "answer": "The Daily Brew Classic Cold Brew 6‑pack (200 ml each) is priced at **Rs 540** (MRP Rs 600).",
+    "kb_used": [
+      "kb-006",
+      "kb-007",
+      "kb-001"
+    ],
+    "input_tokens": 290,
+    "output_tokens": 52,
+    "latency_s": 0.59
+  },
+  {
+    "question": "Do you have a discount code for my first order?",
+    "answer": "Yes! Use code **BREW15** for a flat 15% off on your first order. If your order totals above Rs 499, delivery will be free. Enjoy your brew!",
+    "kb_used": [
+      "kb-013",
+      "kb-004",
+      "kb-018"
+    ],
+    "input_tokens": 268,
+    "output_tokens": 57,
+    "latency_s": 6.84
+  },
+  {
+    "question": "Can I cancel my order after it has shipped?",
+    "answer": "I’m sorry, but once an order has shipped it can’t be cancelled. If you need help with anything else, I can connect you to our support team.",
+    "kb_used": [
+      "kb-014",
+      "kb-004",
+      "kb-013"
+    ],
+    "input_tokens": 266,
+    "output_tokens": 55,
+    "latency_s": 6.82
+  },
+  {
+    "question": "Do you sell decaf coffee?",
+    "answer": "I’m not sure about that. I can connect you to our support team for more details.",
+    "kb_used": [
+      "kb-006",
+      "kb-001",
+      "kb-002"
+    ],
+    "input_tokens": 291,
+    "output_tokens": 32,
+    "latency_s": 6.83
+  },
+  {
+    "question": "How do I make coffee in a French press?",
+    "answer": "To brew our beans in a French press, use 1 part coarse‑ground coffee to 15 parts hot water (about 93 °C) and steep for 4 minutes before pressing.",
+    "kb_used": [
+      "kb-010",
+      "kb-009",
+      "kb-001"
+    ],
+    "input_tokens": 295,
+    "output_tokens": 54,
+    "latency_s": 7.12
+  },
+  {
+    "question": "Can I return an opened bottle of cold brew?",
+    "answer": "No, opened bottles of Daily Brew cold brew cannot be returned. If you have any other concerns, let me know!",
+    "kb_used": [
+      "kb-015",
+      "kb-001",
+      "kb-005"
+    ],
+    "input_tokens": 290,
+    "output_tokens": 48,
+    "latency_s": 6.75
+  }
+]

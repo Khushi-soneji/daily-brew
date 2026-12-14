@@ -1,0 +1,3 @@
+id: kb-013
+topic: offers
+text: Use code BREW15 for flat 15% off on your first order. Delivery is free on orders above Rs 499.

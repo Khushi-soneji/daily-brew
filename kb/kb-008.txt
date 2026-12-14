@@ -1,0 +1,3 @@
+id: kb-008
+topic: products
+text: Daily Brew Instant Coffee is Rs 249 per jar. One jar makes about 50 cups.

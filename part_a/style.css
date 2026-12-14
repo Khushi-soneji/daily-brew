@@ -1,0 +1,223 @@
+:root {
+    --accent: #6f4e37;
+    --text: #2b2118;
+    --muted: #6b5f56;
+    --bg: #fffaf5;
+    --card: #ffffff;
+    --line: #eadfd3;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Makes the hidden attribute always win, so the banner really disappears */
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.5;
+}
+
+/* ---- Offer banner ---- */
+.banner {
+    background: var(--accent);
+    color: #fff;
+    text-align: center;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ---- Product switcher ---- */
+.switcher {
+    display: flex;
+    gap: 8px;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 12px 16px 0;
+}
+
+.switcher a {
+    flex: 1;
+    text-align: center;
+    padding: 8px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.switcher a.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+/* ---- Top part of the product ---- */
+.hero {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    border-radius: 16px;
+    background: var(--card);
+    border: 1px solid var(--line);
+}
+
+h1 {
+    font-size: 24px;
+    margin: 16px 0 2px;
+}
+
+.pack {
+    color: var(--muted);
+    margin: 0;
+}
+
+.tagline {
+    margin: 8px 0 0;
+}
+
+.price-row {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.mrp {
+    color: var(--muted);
+    text-decoration: line-through;
+}
+
+.discount {
+    background: #e7f5ea;
+    color: #1b6e32;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 6px;
+}
+
+.buy-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* ---- Sections ---- */
+section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px;
+    margin-top: 16px;
+}
+
+section h2 {
+    font-size: 18px;
+    margin: 0 0 8px;
+}
+
+section ul,
+section ol {
+    margin: 0;
+    padding-left: 20px;
+}
+
+section li {
+    margin-bottom: 6px;
+}
+
+/* ---- FAQs ---- */
+details {
+    border-top: 1px solid var(--line);
+    padding: 10px 0;
+}
+
+details:first-of-type {
+    border-top: none;
+}
+
+summary {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+details p {
+    margin: 8px 0 0;
+    color: var(--muted);
+}
+
+/* ---- Reviews ---- */
+.stars {
+    color: #e0a100;
+    letter-spacing: 2px;
+}
+
+.rating-summary {
+    margin: 0 0 12px;
+}
+
+.review {
+    border-top: 1px solid var(--line);
+    padding: 10px 0;
+}
+
+.review-name {
+    font-weight: 600;
+}
+
+.review p {
+    margin: 4px 0 0;
+    color: var(--muted);
+}
+
+.error {
+    padding: 16px;
+    color: #a11;
+}
+
+/* ---- Slightly bigger screens ---- */
+@media (min-width: 700px) {
+    .hero {
+        height: 280px;
+        font-size: 110px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .buy-button {
+        width: auto;
+        padding: 14px 40px;
+    }
+}

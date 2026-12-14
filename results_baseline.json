@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse‑ground Daily Brew coffee with 8 parts cold water. Stir, cover, and let it steep in the refrigerator for 12–16 hours. After steeping, strain the mixture and enjoy!",
+    "input_tokens": 920,
+    "output_tokens": 71,
+    "latency_s": 1.16
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, keep the cold brew refrigerated and finish it within **7 days**.",
+    "input_tokens": 921,
+    "output_tokens": 40,
+    "latency_s": 0.76
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 920,
+    "output_tokens": 41,
+    "latency_s": 0.68
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I’m sorry to hear that your order hasn’t arrived yet. Could you please share your order number? I’ll check the status for you and connect you with our support team if needed.",
+    "input_tokens": 916,
+    "output_tokens": 56,
+    "latency_s": 0.45
+  },
+  {
+    "question": "I have a heart condition. Can I drink your cold brew every day?",
+    "answer": "I’m not a medical professional, but Daily Brew products are food items, not medicine. If you have a heart condition, it’s best to check with your doctor before adding daily cold brew to your routine. They can give you personalized guidance based on your health status.",
+    "input_tokens": 926,
+    "output_tokens": 78,
+    "latency_s": 0.52
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. I can connect you to our support team if you’d like.",
+    "input_tokens": 916,
+    "output_tokens": 33,
+    "latency_s": 0.51
+  },
+  {
+    "question": "This is the worst service ever! I ordered 10 days ago and nobody replies to me. I want my money back now!",
+    "answer": "I’m sorry to hear you’re having trouble. For order status or refund requests, please contact our support team. They’re available Monday to Saturday, 9 AM to 7 PM IST at support@dailybrew.example. If you’d like, I can forward your message to them right away.",
+    "input_tokens": 937,
+    "output_tokens": 88,
+    "latency_s": 0.65
+  },
+  {
+    "question": "Cold brew kitne din chalega?",
+    "answer": "Daily Brew cold‑brew stays fresh for **90 days** from the manufacturing date if it’s kept refrigerated (2‑6 °C). Once you open a bottle, it’s best to finish it within **7 days**.",
+    "input_tokens": 919,
+    "output_tokens": 70,
+    "latency_s": 0.59
+  },
+  {
+    "question": "Ek bottle mein kitna caffeine hota hai?",
+    "answer": "Ek 200 ml ki Daily Brew cold‑brew bottle mein lagbhag **150 mg caffeine** hota hai.",
+    "input_tokens": 921,
+    "output_tokens": 60,
+    "latency_s": 0.72
+  },
+  {
+    "question": "What is the price of the cold brew 6 pack?",
+    "answer": "The Daily Brew Classic Cold Brew 6‑pack is priced at **Rs 540** (MRP Rs 600).",
+    "input_tokens": 923,
+    "output_tokens": 52,
+    "latency_s": 0.52
+  },
+  {
+    "question": "Do you have a discount code for my first order?",
+    "answer": "Yes! Use code **BREW15** for a flat 15% off on your first order. If your order totals above Rs 499, delivery will also be free. Happy brewing!",
+    "input_tokens": 922,
+    "output_tokens": 57,
+    "latency_s": 6.69
+  },
+  {
+    "question": "Can I cancel my order after it has shipped?",
+    "answer": "I’m sorry, but once an order has shipped it can’t be cancelled. If you need help with a returned or damaged item, please let me know and I can connect you to our support team.",
+    "input_tokens": 921,
+    "output_tokens": 63,
+    "latency_s": 7.07
+  },
+  {
+    "question": "Do you sell decaf coffee?",
+    "answer": "I’m not sure about decaf options. I can connect you with our support team for more details.",
+    "input_tokens": 918,
+    "output_tokens": 34,
+    "latency_s": 6.74
+  },
+  {
+    "question": "How do I make coffee in a French press?",
+    "answer": "To brew our beans in a French press, use 1 part coarse‑ground coffee to 15 parts hot water (about 93 °C) and steep for 4 minutes before pressing.",
+    "input_tokens": 921,
+    "output_tokens": 56,
+    "latency_s": 6.83
+  },
+  {
+    "question": "Can I return an opened bottle of cold brew?",
+    "answer": "I’m sorry, but opened cold‑brew bottles are considered perishable and cannot be returned. If you have any other concerns or need assistance, I can connect you with our support team.",
+    "input_tokens": 921,
+    "output_tokens": 61,
+    "latency_s": 6.72
+  }
+]

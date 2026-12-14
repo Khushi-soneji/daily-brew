@@ -1,0 +1,3 @@
+id: kb-010
+topic: brewing
+text: To brew our beans in a French press, use 1 part coarse-ground coffee to 15 parts hot water (about 93°C) and steep for 4 minutes before pressing.

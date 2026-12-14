@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daily Brew</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- The offer banner. It stays hidden unless the offer dates are active. -->
+    <div id="offer-banner" class="banner" hidden></div>
+
+    <!-- Two links so you can show both products from the same template -->
+    <nav class="switcher">
+        <a id="link-classic" href="?product=classic-cold-brew">Classic</a>
+        <a id="link-hazelnut" href="?product=hazelnut-cold-brew">Hazelnut</a>
+    </nav>
+
+    <!-- All product content is built here by app.js -->
+    <main id="product"></main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

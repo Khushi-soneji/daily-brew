@@ -1,0 +1,61 @@
+{
+    "id": "hazelnut-cold-brew",
+    "name": "Daily Brew Hazelnut Cold Brew",
+    "pack": "200 ml × 6 pack",
+    "tagline": "Our smooth cold brew with a light, nutty hazelnut finish.",
+    "emoji": "🌰",
+    "accentColor": "#a0522d",
+    "price": 576,
+    "mrp": 640,
+    "benefits": [
+        "Naturally flavoured with a gentle hazelnut note",
+        "Slow-steeped for 12-16 hours for a smooth taste",
+        "Ready to drink, great over ice or with milk"
+    ],
+    "ingredients": "Filtered water, 100% Arabica coffee, natural hazelnut flavour. No preservatives.",
+    "howToServe": [
+        "Keep the bottle refrigerated at 2-6°C.",
+        "Shake well and pour over ice.",
+        "Try it with oat milk for a dessert-style drink.",
+        "Once opened, finish within 7 days."
+    ],
+    "faqs": [
+        {
+            "q": "Does it taste sweet?",
+            "a": "It has a light hazelnut aroma and finish, but no added sugar."
+        },
+        {
+            "q": "How long does it last?",
+            "a": "Unopened bottles stay fresh for 90 days from the manufacturing date if kept refrigerated. Once opened, finish within 7 days."
+        },
+        {
+            "q": "How much caffeine is in one bottle?",
+            "a": "One 200 ml bottle has about 150 mg caffeine."
+        },
+        {
+            "q": "Can I cancel after the order has shipped?",
+            "a": "No. Orders can be cancelled only before they are shipped, by contacting our support team."
+        }
+    ],
+    "reviews": {
+        "rating": 4.4,
+        "count": 64,
+        "items": [
+            {
+                "name": "Kavya P.",
+                "rating": 5,
+                "text": "The hazelnut flavour is subtle, not fake. Loved it with milk."
+            },
+            {
+                "name": "Arjun M.",
+                "rating": 4,
+                "text": "Nice change from the classic. Smooth and easy to drink."
+            },
+            {
+                "name": "Sana T.",
+                "rating": 4,
+                "text": "Good taste and quick delivery."
+            }
+        ]
+    }
+}

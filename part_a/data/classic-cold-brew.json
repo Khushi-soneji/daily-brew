@@ -1,0 +1,61 @@
+{
+    "id": "classic-cold-brew",
+    "name": "Daily Brew Classic Cold Brew",
+    "pack": "200 ml × 6 pack",
+    "tagline": "Smooth, ready-to-drink cold brew. Just pour over ice.",
+    "emoji": "☕",
+    "accentColor": "#6f4e37",
+    "price": 540,
+    "mrp": 600,
+    "benefits": [
+        "Slow-steeped for 12-16 hours for a smooth, low-bitterness taste",
+        "About 150 mg caffeine per 200 ml bottle",
+        "Ready to drink, no brewing or cleanup needed"
+    ],
+    "ingredients": "Filtered water, 100% Arabica coffee. No added sugar, no preservatives.",
+    "howToServe": [
+        "Keep the bottle refrigerated at 2-6°C.",
+        "Shake well and pour over ice.",
+        "Add milk or sparkling water if you like.",
+        "Once opened, finish within 7 days."
+    ],
+    "faqs": [
+        {
+            "q": "How long does the cold brew last?",
+            "a": "Unopened bottles stay fresh for 90 days from the manufacturing date if kept refrigerated. Once opened, finish within 7 days."
+        },
+        {
+            "q": "How much caffeine is in one bottle?",
+            "a": "One 200 ml bottle has about 150 mg caffeine."
+        },
+        {
+            "q": "Can I return an opened bottle?",
+            "a": "No. Cold brew is perishable, so opened bottles cannot be returned. If an item arrives damaged or wrong, tell our support team within 48 hours of delivery with a photo."
+        },
+        {
+            "q": "How long does delivery take?",
+            "a": "Orders ship in 1-2 business days. Delivery takes 3-7 business days depending on your pin code."
+        }
+    ],
+    "reviews": {
+        "rating": 4.6,
+        "count": 128,
+        "items": [
+            {
+                "name": "Asha R.",
+                "rating": 5,
+                "text": "Smooth and not bitter at all. My morning routine now."
+            },
+            {
+                "name": "Rohit K.",
+                "rating": 4,
+                "text": "Great taste. Wish the pack came in a bigger size."
+            },
+            {
+                "name": "Meera S.",
+                "rating": 5,
+                "text": "Arrived well packed and still cold. Will order again."
+            }
+        ]
+    }
+}
